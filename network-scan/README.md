@@ -1,10 +1,26 @@
 # Network Scan Lab
-## Tools used -nmap
-## Objective...
-## Learn how to scan a network for...
-## Host Discovery: nmap -sn <target ip/subnet>
-## Port scnning: nmap -sT <target ip/subnet>
-## Service Detection: nmap-sV <target ip/subnet>
-## Results Active hosts,Ip adresses,open ports and runnng services were identified
-## Tools Used -Nmap
-## What i learned: How to discover Hosts, Scan ports, and Identify running services
+
+## Tools Used
+- Nmap
+
+## Objective
+To learn ho to scan a network and identify active hosts and services.
+
+## Commands used
+- Host discovery:
+  nmap -sn <target ip>
+- Port scanning:
+  nmap -sP <target ip>
+- Service detection:
+  nmap -sV <target ip>
+
+## Results
+-  Identified active hosts
+-  Detected open ports
+-  Discovered running servces
+
+## What I Learned
+- How to discover hosts on a network
+- How to scan ports
+- How to identify running services
+-  
